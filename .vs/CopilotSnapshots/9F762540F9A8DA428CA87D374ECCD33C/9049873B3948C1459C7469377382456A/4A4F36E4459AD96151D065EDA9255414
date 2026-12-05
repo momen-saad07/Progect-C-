@@ -1,0 +1,62 @@
+﻿using SmartControls.Components;
+using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using SmartControls;
+using System.Windows.Forms;
+
+namespace ConsoleApp1
+{
+    internal class Form2 : Form
+    {
+        Label cou_name;
+        Label cou_hour;
+        Label cou_deg;
+        TextBox name;
+        TextBox hour;
+        TextBox deg;
+        public Form2()
+        {
+            this.Text = "Form2";
+            this.WindowState = FormWindowState.Maximized;
+            this.BackColor = ColorTranslator.FromHtml("#0F172A");
+            set_course();
+        }
+        public void set_course()
+        {
+            name = new TextBox()
+            {
+                Location = new Point(540, 300),
+                BorderStyle = BorderStyle.FixedSingle,
+                Multiline = true,
+                Size = new Size(550, 100),
+                BackColor = ColorTranslator.FromHtml("#22D3EE"),
+            };
+            this.Controls.Add(name);
+
+            hour = new TextBox()
+            {
+                Location = new Point(540, 450),
+                BorderStyle = BorderStyle.FixedSingle,
+                Multiline = true,
+                Size = new Size(550, 100),
+                BackColor = ColorTranslator.FromHtml("#22D3EE"),
+            };
+            this.Controls.Add(hour);
+
+            deg = new TextBox()
+            {
+                Location = new Point(540, 600),
+                BorderStyle = BorderStyle.FixedSingle,
+                Multiline = true,
+                Size = new Size(550, 100),
+                BackColor = ColorTranslator.FromHtml("#22D3EE"),
+            };
+            this.Controls.Add(deg);
+        }
+    }
+}

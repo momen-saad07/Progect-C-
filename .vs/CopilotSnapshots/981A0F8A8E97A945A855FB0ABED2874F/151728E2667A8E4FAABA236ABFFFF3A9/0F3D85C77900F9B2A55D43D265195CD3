@@ -1,0 +1,92 @@
+﻿using SmartControls.Components;
+using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Guna.UI2.WinForms;
+using SmartControls;
+using System.Windows.Forms;
+using System.Drawing.Drawing2D;
+
+namespace ConsoleApp1
+{
+    internal class Form2 : Form
+    {
+        Label cou_name;
+        Label cou_hour;
+        Label cou_deg;
+        Label icon1;
+        TextBox name;
+        TextBox hour;
+        TextBox deg;
+        public Form2()
+        {
+            Font = new Font("Segoe UI", 26, FontStyle.Regular);
+            this.Text = "Form2";
+            Width = 1200;
+            Height = 1300;
+            this.WindowState = FormWindowState.Maximized;
+            this.BackColor = ColorTranslator.FromHtml("#0F172A");
+            set_course();
+        }
+        public void set_course()
+        {
+
+            Guna2GradientPanel rec = new Guna2GradientPanel()
+            {
+                //Name = "RegistrationCard",
+                Size = new Size(830, 550),
+                FillColor = ColorTranslator.FromHtml("navy"),
+                FillColor2 = ColorTranslator.FromHtml("#22D3EE"),
+                BorderRadius = 30,
+                BorderThickness = 1,
+                BorderColor = ColorTranslator.FromHtml("#293D60"),
+                BackColor = Color.Transparent
+            };
+
+            // Shadow
+            rec.ShadowDecoration.Enabled = true;
+            rec.ShadowDecoration.Color = Color.FromArgb(100, 20, 121, 245);
+            rec.ShadowDecoration.Depth = 30;
+            rec.ShadowDecoration.Shadow = new Padding(10);
+            rec.ShadowDecoration.BorderRadius = 30;
+
+            // Center Card
+            rec.Location = new Point(
+                (this.ClientSize.Width - rec.Width) / 2,
+                (this.ClientSize.Height - rec.Height) / 2
+            );
+
+            this.Controls.Add(rec);
+            Guna2GradientPanel rec2 = new Guna2GradientPanel()
+            {
+                //Name = "RegistrationCard",
+                Size = new Size(80, 80),
+                FillColor = ColorTranslator.FromHtml("#0f77e8"),
+                FillColor2 = ColorTranslator.FromHtml("#083582"),
+                BorderRadius = 10,
+                BorderThickness = 1,
+                Location = new Point(200, 50),
+                GradientMode = LinearGradientMode.ForwardDiagonal,
+                BackColor = Color.Transparent
+            };
+            rec.Controls.Add(rec2);
+            //**************************labela**************************
+            icon1 = new Label()
+            {
+                Text = "📚",
+                Dock = DockStyle.Fill,
+                TextAlign = ContentAlignment.MiddleCenter,
+                Font = new Font("Segoe UI Emoji", 24, FontStyle.Regular),
+                BackColor = Color.Transparent,
+                ForeColor = Color.White
+            };
+            rec2.Controls.Add(icon1);
+            icon1.BringToFront();
+
+        }
+    }
+}

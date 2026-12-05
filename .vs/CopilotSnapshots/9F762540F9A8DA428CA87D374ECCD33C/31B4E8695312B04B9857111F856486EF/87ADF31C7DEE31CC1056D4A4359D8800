@@ -1,0 +1,61 @@
+﻿using SmartControls.Components;
+using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using SmartControls;
+using System.Windows.Forms;
+
+namespace ConsoleApp1
+{
+    internal class Form2 : Form
+    {
+        Label cou_name;
+        Label cou_hour;
+        Label cou_deg;
+        public Form2()
+        {
+            this.WindowState = FormWindowState.Maximized;
+            this.BackColor = ColorTranslator.FromHtml("#0F172A");
+        }
+        public void set_course(string name, string hour, string deg)
+        {
+            cou_name = new Label()
+            {
+                Text = name,
+                Location = new Point(300, 100),
+                Font = new Font("cairo", 34, FontStyle.Bold),
+                BackColor = ColorTranslator.FromHtml("#22D3EE"),
+                ForeColor = Color.White,
+                AutoSize = true
+            };
+            this.Controls.Add(cou_name);
+            cou_name.BringToFront();
+            cou_hour = new Label()
+            {
+                Text = hour,
+                Location = new Point(300, 200),
+                Font = new Font("Segoe UI", 26, FontStyle.Regular),
+                BackColor = ColorTranslator.FromHtml("#22D3EE"),
+                ForeColor = Color.White,
+                AutoSize = true
+            };
+            this.Controls.Add(cou_hour);
+            cou_hour.BringToFront();
+            cou_deg = new Label()
+            {
+                Text = deg,
+                Location = new Point(300, 300),
+                Font = new Font("Segoe UI", 26, FontStyle.Regular),
+                BackColor = ColorTranslator.FromHtml("#22D3EE"),
+                ForeColor = Color.White,
+                AutoSize = true
+            };
+            this.Controls.Add(cou_deg);
+            cou_deg.BringToFront();
+        }
+    }
+}

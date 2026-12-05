@@ -1,0 +1,11 @@
+J:\Projects\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+J:\Projects\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+J:\Projects\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+J:\Projects\ConsoleApp1\ConsoleApp1\bin\Debug\SmartControls.dll
+J:\Projects\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+J:\Projects\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+J:\Projects\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleA.CB28C8CC.Up2Date
+J:\Projects\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+J:\Projects\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+J:\Projects\ConsoleApp1\ConsoleApp1\bin\Debug\Guna.UI2.dll
+J:\Projects\ConsoleApp1\ConsoleApp1\bin\Debug\Guna.UI2.xml
